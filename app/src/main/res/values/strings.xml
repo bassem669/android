@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">carte visite</string>
+    <string name="titre">Etudiant de ISET Klebia</string>
+    <string name="address">rue libya, Klebia, Nabeul</string>
+    <string name="email">bassem@gmail.com</string>
+    <string name="fullName">Bassem Mathlouthi</string>
+    <string name="tel">12345678</string>
+</resources>
